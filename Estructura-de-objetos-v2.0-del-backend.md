@@ -1,4 +1,4 @@
-Centros de Reciclaje:
+Centros de Reciclaje:  
 *ID API
   *title	Elemento del módulo Node		
 *Subprograma
