@@ -1,8 +1,8 @@
 Centros de Reciclaje:  
 * ID API  
-  * title	Elemento del módulo Node  
+ * title	Elemento del módulo Node  
 * Subprograma  
-  * field_subprograma_asociado	Entity Reference	Lista de selección  
+ * field_subprograma_asociado	Entity Reference	Lista de selección  
 * Nº dentro del subprograma  
   * field_n_dentro_del_subprograma	Número entero	Campo de texto  
 * Ícono (tipo de contenedor)  
