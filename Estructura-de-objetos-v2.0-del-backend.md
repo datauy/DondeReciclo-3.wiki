@@ -1,5 +1,5 @@
 Centros de Reciclaje:  
-*ID API
+ *ID API
   *title	Elemento del módulo Node		
 *Subprograma
   *field_subprograma_asociado	Entity Reference	Lista de selección
