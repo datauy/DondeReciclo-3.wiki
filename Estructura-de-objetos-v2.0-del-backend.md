@@ -50,7 +50,7 @@
 * No recibe
   - field_no_recibe	Lista (de texto)
 
-##Centro de Reciclaje  
+## Centro de Reciclaje  
 * ID API
   - title	Elemento del módulo Node
 * Subprograma
