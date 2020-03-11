@@ -1,6 +1,6 @@
 **Programas**  
 1. Lala
-  * PO
+  - PO
     - Sale la foto?
 2. Mmmm
   - Me parece que no
