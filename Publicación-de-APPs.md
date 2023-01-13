@@ -74,6 +74,8 @@ System:
 4. `ionic info`  
 5. `pod install` (en la carpeta platforms/iOS)
 6. Firmas en Xcode (App y Pods)
-7. Revisar target de versión iOs de Pods y poner en 11 
-8. `ionic cordova build ios --prod`  
+7. Revisar target de versión iOs de Pods y poner en 11
+8. sudo gem install cocoapods
+9. cd platforms/ios && pod repo update && pod install
+10. `ionic cordova build ios --prod`  
 
