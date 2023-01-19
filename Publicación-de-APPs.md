@@ -80,5 +80,6 @@ System:
 7. Revisar target de versión iOs de Pods y poner en 11
 8. sudo gem install cocoapods
 9. cd platforms/ios && pod repo update && pod install
-10. `ionic cordova build ios --prod`  
+10. sudo cordova prepare ios
+11. `ionic cordova build ios --prod`
 
