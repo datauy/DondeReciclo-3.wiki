@@ -12,6 +12,7 @@ zipalign -v 4 app-release-unsigned.apk DondeReciclo3.0.1.apk
 * Node JS v14.18.3
 * Xcode
 * Xcode Command Line Tools (`xcode-select --install`)
+* Archivo de configuración de Firebase en carpeta raíz (GoogleService-Info.plist)
 
 ## Versiones de este procedimiento
 
