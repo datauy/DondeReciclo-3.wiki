@@ -10,6 +10,8 @@ zipalign -v 4 app-release-unsigned.apk DondeReciclo3.0.1.apk
 
 ## Prerequisitos
 * Node JS v14.18.3
+* Xcode
+* Xcode Command Line Tools (`xcode-select --install`)
 
 ## Versiones de este procedimiento
 
