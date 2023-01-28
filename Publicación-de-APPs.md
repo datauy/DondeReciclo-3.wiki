@@ -74,12 +74,7 @@ System:
 1. `sudo npm install -g @angular/cli`  
 2. `sudo npm install -g @ionic/cli`  
 3. `npm install`  
-4. `ionic info`  
-5. `pod install` (en la carpeta platforms/iOS)
-6. Firmas en Xcode (App y Pods)
-7. Revisar target de versión iOs de Pods y poner en 11
-8. sudo gem install cocoapods
-9. cd platforms/ios && pod repo update && pod install
-10. sudo cordova prepare ios
-11. `ionic cordova build ios --prod`
+4. sudo cordova prepare iOS
+5. Firmas en Xcode (App y Pods)
+6. `ionic cordova build ios --prod`
 
