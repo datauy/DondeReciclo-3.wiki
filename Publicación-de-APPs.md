@@ -78,43 +78,43 @@ System:
 5. Firmas en Xcode (App y Pods)
 6. `ionic cordova build ios --prod`
 
-#Procedimiento Xcode
-##Limpieza de pods (cuando se indique)
-cd platforms/ios
-rm Podfile.lock
-rm -Rf Pods
-pod cache clean --all
-pod deintegrate
-pod setup
-pod install
+# Procedimiento Xcode
+## Limpieza de pods (cuando se indique)
+`cd platforms/ios`
+`rm Podfile.lock`
+`rm -Rf Pods`
+`pod cache clean --all`
+`pod deintegrate`
+`pod setup`
+`pod install`
 
-##Verificar versión de ruby >= 2.7
-rvm list o ruby --version
+## Verificar versión de ruby >= 2.7
+`rvm list` o `ruby --version`
 
 ###Reinstalar Ruby con rvm (opcional)
-curl -L https://get.rvm.io | bash -s stable
-source /Users/datauy/.rvm/scripts/rvm
-rvm install ruby-2.7.2
+`curl -L https://get.rvm.io | bash -s stable`
+`source /Users/datauy/.rvm/scripts/rvm`
+`rvm install ruby-2.7.2`
 
-##Reinstalar cocoapods 
-sudo gem uninstall cocoapods
-sudo gem install cocoapods -v 1.9.3
-sudo gem install cocoapods-dependencies
+## Reinstalar cocoapods 
+`sudo gem uninstall cocoapods`
+`sudo gem install cocoapods -v 1.9.3`
+`sudo gem install cocoapods-dependencies`
 
-#Reinstalar IOS
+# Reinstalar IOS
 En la raíz de la instalación
-git checkout tags/4.0.11
-git checkout package.json
-rm package.lock.json
-rm -Rf pl*
-npm i
-ionic cordova prepare ios
+`git checkout tags/4.0.11`
+`git checkout package.json`
+`rm package.lock.json`
+`rm -Rf pl*`
+`npm i`
+`ionic cordova prepare ios`
 
-##Modificar Podfile
+## Modificar Podfile
 platform :ios, '12.1'
 **Ejecutar limpieza de Pods**
 
-##Ejecutamos XCode
+## Ejecutamos XCode
 ### Firmar paquetes (Pods y DR)
 Poner target >= 12.1 (Pods y DR) en PROJECT y TARGETS principales
 ### En DR
