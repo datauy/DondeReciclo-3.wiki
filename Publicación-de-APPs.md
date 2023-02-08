@@ -78,3 +78,68 @@ System:
 5. Firmas en Xcode (App y Pods)
 6. `ionic cordova build ios --prod`
 
+#Procedimiento Xcode
+##Limpieza de pods (cuando se indique)
+cd platforms/ios
+rm Podfile.lock
+rm -Rf Pods
+pod cache clean --all
+pod deintegrate
+pod setup
+pod install
+
+##Verificar versión de ruby >= 2.7
+rvm list o ruby --version
+
+###Reinstalar Ruby con rvm (opcional)
+curl -L https://get.rvm.io | bash -s stable
+source /Users/datauy/.rvm/scripts/rvm
+rvm install ruby-2.7.2
+
+##Reinstalar cocoapods 
+sudo gem uninstall cocoapods
+sudo gem install cocoapods -v 1.9.3
+sudo gem install cocoapods-dependencies
+
+#Reinstalar IOS
+En la raíz de la instalación
+git checkout tags/4.0.11
+git checkout package.json
+rm package.lock.json
+rm -Rf pl*
+npm i
+ionic cordova prepare ios
+
+##Modificar Podfile
+platform :ios, '12.1'
+**Ejecutar limpieza de Pods**
+
+##Ejecutamos XCode
+### Firmar paquetes (Pods y DR)
+Poner target >= 12.1 (Pods y DR) en PROJECT y TARGETS principales
+### En DR
+Quitar framework y realizar ajustes de pantallas e ainda
+### En Pods
+En Project Pods -> build settings -> buscar “quote”, y pasar la opción de Quoted include in Framework Header a NO
+Pasar todas las versiones de Auth a IOS 12.1 o el target usado (main, firebase y GTM)
+
+Correr build
+Corregir las setting sugeridas por el sistema
+Correr archive
+
+## Errores comunes
+AppAuth, building for iOS-armv7 but attempting to link with file built for iOS-arm64
+Undefined symbols for architecture armv7
+
+**Se resuelve cambiando el target a > 12 del modulo que da error**
+
+BuildProductsPath/Release-iphoneos/GoogleTagManager/TagManagerResources.bundle" not found. Run 'pod install' to update the copy resources script
+
+**correr `pod update` en la carpeta platforms ios**
+**Si el error persiste, realizar limpieza de Pods**
+**Realizar nuevamente la configuración de Pods en Xcode y quitar framework de DR**
+
+**Doble quoted fix: build settings Pods ‘quote’ -> no**
+
+Undefined symbol: _OBJC_CLASS_$_OIDTokenResponse
+**Se resuelve cambiando el target a > 12 del modulo que da error**
