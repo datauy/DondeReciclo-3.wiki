@@ -101,6 +101,11 @@ System:
 `sudo gem install cocoapods -v 1.9.3`
 `sudo gem install cocoapods-dependencies`
 
+# Instalar DR (opciona)
+`git clone https://github.com/datauy/DondeReciclo-3.git`
+`cd DondeReciclo-3/`
+`cp <plist dir>/GoogleService-Info.plist ./`
+
 # Reinstalar IOS
 En la raíz de la instalación
 `git checkout tags/4.0.11`
