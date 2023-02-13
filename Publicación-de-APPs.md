@@ -133,6 +133,9 @@ Corregir las setting sugeridas por el sistema
 Correr archive
 
 ## Errores comunes
+https://github.com/dpa99c/cordova-plugin-firebasex/issues/326
+https://github.com/dpa99c/cordova-plugin-firebasex#cordova-cli-builds
+
 AppAuth, building for iOS-armv7 but attempting to link with file built for iOS-arm64
 Undefined symbols for architecture armv7
 
